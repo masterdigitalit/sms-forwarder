@@ -20,7 +20,7 @@ if (rows.length === 0) {
       const online = mins !== null && mins <= ONLINE_THRESHOLD_MINUTES;
       return {
         ID: r.id,
-        'Номер СИМ': r.sim_number,
+        'ID устройства': r.device_id,
         Название: r.label,
         Активен: r.active ? 'да' : 'НЕТ (отозван)',
         Статус: mins === null ? 'ни разу не выходил на связь' : online ? 'онлайн' : `оффлайн (${mins} мин назад)`,
